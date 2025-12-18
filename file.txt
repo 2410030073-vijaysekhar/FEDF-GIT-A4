@@ -1,2 +1,0 @@
-HELLO WELCOME TO A4 GIT CLASS
-This is added in feature1 branch
